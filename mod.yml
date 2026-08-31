@@ -1,0 +1,18 @@
+title: KHDDD TWEWY Traverse Town Music Pack
+originalAuthor: KeybladeBrett
+description: A music pack for KHDDD that replaces Traverse in Trance and Hand to Hand with Underground and Hybrid from The World Ends With You.
+game: kh3d
+dependencies: 
+assets:
+- name: sound\jp\output\BGM\bgm_001.win32.scd
+  method: copy
+  platform: pc
+  package: kh3d_fourth
+  source:
+  - name: sound\jp\output\BGM\bgm_001.win32.scd
+- name: sound\jp\output\BGM\bgm_014.win32.scd
+  method: copy
+  platform: pc
+  package: kh3d_fourth
+  source:
+  - name: sound\jp\output\BGM\bgm_014.win32.scd
